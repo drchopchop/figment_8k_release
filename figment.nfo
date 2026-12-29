@@ -1,0 +1,40 @@
+           ▄▄█        
+         █▀  █   █▄   
+         █   █   █ ▀█▄
+         █   █   █████
+         █   █▄██████▀
+         █   ████▀▀   
+         █   ██  ▀▀▄▄ 
+         █▄  █ ▀▀▄▄  █
+           ▀▀█     ▀▀█
+================================
+    .:. K O N S U M E R .:.
+================================
+
+         f i g m e n t
+
+    an 8K javascript memory
+      for dream210 2026
+
+code : necros
+moral support and greets: acryl, ]^Zz, hfr, virgill
+
+making it work:
+
+should work in chrome with --allow-file-access-from-files
+also works in safari if you settings -> developer -> disable local file restrictions
+or just serve with a local webserver
+
+================================
+
+ramblings:
+
+I recently felt a strange compulsion to make a demo again, after Acryl dragged me back into the scene with Supercluster. Given that most of my free time is spent on my Mac laptop traveling to/from work, I decided to do something in Javascript because it was easy to build/test when I had time on the train.  
+
+Thanks to iq for the SDF knowledge (and noise functions) and everyone who has paved the way for JS demo frameworks.
+
+a few notes:
+
+- The fuzzy grass effect is a raymarched repeating SDF cylinder field. The spacing and shape are perturbed by a noise function. I basically just tried a number of different ones until I found something that I liked, and the glitchiness is part of the aesthetic :)
+
+- Synth is a multi-VCO with ADSR and a moog-style filter. Less like 4klang and more like a standard synth where you have some LFOs that can modulate other parameters. There's also global automation curves so that you can sweep a number of envelopes at once (like when the snow hits towards the end). Compiling the audio is fun because roadroller is non-deterministic, so I would randomly tweak the song slightly and recompile over and over until it fit into 8K.
