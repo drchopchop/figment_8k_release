@@ -1,10 +1,12 @@
-f i g m e n t
+`f i g m e n t`
 
 an 8K javascript memory for dream210 2026
 
 code : necros
 
 moral support and greets: acryl, ]^Zz, hfr, virgill
+
+live version: https://drchopchop.github.io/figment_8k_release/index.html
 
 making it work:
 
